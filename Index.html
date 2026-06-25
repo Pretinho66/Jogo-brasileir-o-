@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>Draft Brasileirão 7 a 0</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container" id="app">
+        <header>
+            <h1>⚽ DRAFT <span>BRASILEIRÃO</span></h1>
+            <div class="badge">7 a 0</div>
+        </header>
+
+        <div class="status-bar">
+            <span>🧑‍🏫 Você</span>
+            <span id="contador">📋 0/11</span>
+            <span id="faseDisplay">🎯 Draft</span>
+        </div>
+
+        <div class="time-grid" id="timeGrid"></div>
+
+        <div class="draft-area">
+            <div class="draft-header">
+                <div class="dado-sorteado" id="dadoSorteado">🎲 Rolar Dado</div>
+                <div id="mensagemAcao" class="mensagem">Clique em "Rolar Dado"</div>
+            </div>
+            <div class="opcoes" id="opcoesContainer"></div>
+            <div class="acoes">
+                <button class="btn btn-primary" id="btnRolar">🎲 Rolar</button>
+                <button class="btn btn-success" id="btnSimular">🏆 Simular</button>
+                <button class="btn btn-danger" id="btnReiniciar">🔄 Reiniciar</button>
+            </div>
+        </div>
+
+        <div class="simulacao-box" id="simulacaoBox">
+            <h3>📊 Copa do Brasil</h3>
+            <div id="jogosContainer" class="jogos-lista">
+                <div class="placeholder">Monte seu time e simule</div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
